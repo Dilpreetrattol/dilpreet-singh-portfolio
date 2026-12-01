@@ -15,7 +15,7 @@ export const site = {
 
   githubUrl: "https://github.com/Dilpreetrattol",
 
-  email: "dilpreersr.work@gmail.com",
+  email: "dilpreetsr.work@gmail.com",
 
   linkedinUrl: "https://www.linkedin.com/in/dilpreetrattol",
 
